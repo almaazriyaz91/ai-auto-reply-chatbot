@@ -2,7 +2,6 @@
 
 An intelligent desktop automation tool that watches a chosen WhatsApp Desktop chat and automatically replies to incoming messages using Google's Gemini AI — responding in a natural, persona-driven conversational style rather than generic bot-like text.
 
-> ⚙️ Source code for this project is kept private. This README documents the concept, features, and behavior of the project for showcase purposes.
 
 ---
 
