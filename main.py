@@ -27,9 +27,9 @@ from dotenv import load_dotenv
 # separate script to find the correct (x, y) for each element below.
 # ---------------------------------------------------------------------------
 
-WHATSAPP_ICON = (1434, 1058)   # WhatsApp Desktop icon in the taskbar
+WHATSAPP_ICON = (1325, 1057)   # WhatsApp Desktop icon in the taskbar
 SEARCH_BOX = (424, 213)        # WhatsApp's search bar (top-left of the app)
-CHAT_AREA = (1546, 687)        # A point inside the open chat's message area
+CHAT_AREA = (1888, 693)        # A point inside the open chat's message area
 MESSAGE_BOX = (932, 973)      # The text input box at the bottom of a chat
 
 # Drag range used to highlight the latest messages in the open chat so they
@@ -173,7 +173,6 @@ def run_bot(contact_name: str):
             try:
                 reply = generate_reply(chat_text)
                 send_reply(reply)
-                time.sleep(1)
             except Exception as e:
                 print("Gemini API Error:", e)
                 break
